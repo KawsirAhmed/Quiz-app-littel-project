@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Quiz App</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <!-- Main application wrapper -->
+ <div class="app">
+   <!-- Quiz Screen -->
+   <div id="quizScreen">
+     <!-- Progress and score info header -->
+     <div class="top-row">
+       <span id="questionNum">Question 1 of 5</span>
+       <span id="scoreText">Score: 0</span>
+     </div>
+
+
+     <!-- Visual progress bar indicator -->
+     <div class="progress-bar">
+       <div id="progressFill" class="progress-fill"></div>
+     </div>
+
+
+     <!-- Question display title -->
+     <h2 id="questionText" class="question">Question text goes here</h2>
+
+
+     <!-- Answer options container -->
+     <div id="optionsContainer" class="options"></div>
+
+
+     <!-- Next question button -->
+     <button id="nextBtn" class="next-btn hidden">Next Question</button>
+   </div>
+
+
+   <!-- Results Screen -->
+   <div id="resultScreen" class="hidden">
+     <h2 class="question">Quiz Complete!</h2>
+     <div id="resultScore" class="result-score">0 / 5</div>
+     <p id="resultMsg" class="result-msg">Great job!</p>
+     <button id="restartBtn" class="next-btn">Try Again</button>
+   </div>
+ </div>
+
+
+ <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
